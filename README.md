@@ -75,6 +75,13 @@ The following cmake arguments are available when compiling:
 - `RETRO_NETWORKING`: Enables or disables networking features used for Sonic 2's 2P VS mode. Takes a boolean, defaults to `on`.
 - `RETRO_SDL_VERSION`: *Only change this if you know what you're doing.* Switches between using SDL1 or SDL2. Takes an integer of either `1` or `2`, defaults to `2`.
 
+# Customer Reviews:
+
+* "NEIN, TROLL ICH" -Klaus Marks
+* "LAW ENFORCEMENT JUMPSCARE!!!!" -Dean Marks
+* "KEEP ON GAMBLING Y'ALL" -Cameron Bucklen
+* "KEEP ON SCAMMING!!" -CrackHeadJoey
+
 # Server
 The multiplayer server requires Python 3.8 or later. You can download Python [here](https://www.python.org/downloads/).
 To use the server, open Command Prompt in the folder [Server.py](./Server/Server.py) is located in, then run the command `py -3 Server.py [local IPv4 address] [port] debug`. You can find your local IPv4 address using the command `ipconfig`.
