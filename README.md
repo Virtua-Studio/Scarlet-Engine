@@ -1,4 +1,4 @@
-![](header.png?raw=true)
+![](dylanengine.png?raw=true)
 
 A modded version of RSDKv4 with fan game development in mind.
 
