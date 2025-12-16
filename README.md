@@ -2,37 +2,10 @@
 
 A modded version of RSDKv4 with fan game development in mind.
 
-# **SUPPORT THE OFFICIAL RELEASES OF SONIC 1 & 2**
-+ Without the offical releases of Sonic 1 & Sonic 2, neither this project or the original RSDKv4 decompilation wouldn't be possible!
+# **PIRATE SONIC 1 & 2**
+We will be providing the assets from these videogames for use with this project.
 
-+ You can get official releases of Sonic 1 & Sonic 2 from:
-  * Windows
-    * Via Steam, from [Sonic Origins](https://store.steampowered.com/app/1794960)
-    * Via the Epic Games Store, from [Sonic Origins](https://store.epicgames.com/en-US/p/sonic-origins)
-  * iOS
-    * [Sonic 1, Via the App Store](https://apps.apple.com/au/app/sonic-the-hedgehog-classic/id316050001)
-    * [Sonic 2, Via the App Store](https://apps.apple.com/au/app/sonic-the-hedgehog-2-classic/id347415188)
-    * A tutorial for finding the game assets from the iOS versions can be found [here](https://gamebanana.com/tuts/14491).
-  * Android
-    * [Sonic 1, Via Google Play](https://play.google.com/store/apps/details?id=com.sega.sonic1px)
-    * [Sonic 2, Via Google Play](https://play.google.com/store/apps/details?id=com.sega.sonic2.runner)
-    * [Sonic 1, Via Amazon](https://www.amazon.com.au/Sega-of-America-Sonic-Hedgehog/dp/B00D74DVKM)
-    * [Sonic 2, Via Amazon](https://www.amazon.com.au/Sega-of-America-Sonic-Hedgehog/dp/B00HAPRVWS)
-    * A tutorial for finding the game assets from the Android versions can be found [here](https://gamebanana.com/tuts/14492).
-
-   * However, if you want a project that was made with Scarlet in mind, check out it's companion project: [RSDK-GDT 2.0](https://github.com/youngerelk1/RSDK-GDT/tree/main), the first (and only) framework for the Retro Engine!
-
-Even if your platform isn't supported by the official releases, you **must** buy or officially download it for the assets (you don't need to run the official release, you just need the game assets (if running the original games (Sonic 1 & Sonic 2 in this case))
-).
-
-# Additional Tweaks over RSDKv4
-* Adds the video playback from RSDKv3
-* Added all the features from every revision of RSDKv4 (REV00, REV01, REV02 & REV03)
-* Removed the 2MBs Audio limit
-* Re-adds the Disable Focus Pause that was missing from the Mobile versions of RSDKv4
-* Extra functions for the scripting language (such as RSDKv5(U)-backported functions, alongside with RSDKv3 & RSDKv2/Sonic Nexus functions)
-
-# Scarlet Engine's Compatible Games
+# Dylan Engine's Compatible Games
 * Sonic 1
 * Sonic 2
 * Virtua Scarlet
@@ -87,7 +60,7 @@ The resulting build will be located somewhere in `build/` depending on your syst
 The following cmake arguments are available when compiling:
 - Use these on the first `cmake -B build` step like so: `cmake -B build -DRETRO_DISABLE_PLUS=on`
 
-### Scarlet Engine flags
+### Dylan Engine flags
 - `RETRO_DISABLE_PLUS`: Whether or not to disable the Plus DLC. Takes a boolean (on/off): build with `on` when compiling for distribution. Defaults to `off`.
 - `RETRO_FORCE_CASE_INSENSITIVE`: Forces case insensivity when loading files. Takes a boolean, defaults to `off`.
 - `RETRO_MOD_LOADER`: Enables or disables the mod loader. Takes a boolean, defaults to `on`.
