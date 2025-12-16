@@ -90,7 +90,7 @@ Note that the C++ server found in the `Server` folder has been deprecated and no
 # FAQ
 You can find the FAQ [here](./FAQ.md).
 
-# **Reminder Klashicola or whatever tf name he goes by now, IS A LITERAL PEDO**
+# **Reminder Klashicola or whatever tf name he goes by now, IS A BIAAAATCH**
 
 # Special Thanks
 * Dean Marks
