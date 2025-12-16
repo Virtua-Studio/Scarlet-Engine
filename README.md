@@ -1,6 +1,6 @@
 ![](dylanengine.png?raw=true)
 
-A modded version of RSDKv4 with fan game development in mind.
+WE AREEEEEE CHARRRRRRLIE KIIIIIIRRRRRRRKKKKKK #KAMALA2028
 
 # **PIRATE SONIC 1 & 2**
 We will be providing the assets from these videogames for use with this project.
