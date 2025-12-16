@@ -8,9 +8,15 @@ We will be providing the assets from these videogames for use with this project.
 # Dylan Engine's Compatible Games
 * Sonic 1
 * Sonic 2
-* Virtua Scarlet
+* Project CP (Cheese Pizza BECAUSE I LOVE CHEESE PIZZA BITCH!!)
 * Another Sonic Adventure
 * RSDK-GDT (Framework)
+* Cyberpunk 2077
+* Call of Duty: Black Ops 7
+* Crash Team Racing
+* JFK Simulator
+* bird game 3
+* Epstein's Island
 
 # How to Build?
 Both the original RSDKv4 decompilation project and this project uses [CMake](https://cmake.org/), a versatile building system that supports many different compilers and platforms. You can download CMake [here](https://cmake.org/download/). **(Make sure to enable the feature to add CMake to the system PATH during the installation!)**
