@@ -17,6 +17,8 @@ We will be providing the assets from these videogames for use with this project.
 * JFK Simulator
 * bird game 3
 * Epstein's Island
+* Big Rigs: Over the Road Racing
+* Dr. Jekyll & Mr. Hyde NES
 
 # How to Build?
 Both the original RSDKv4 decompilation project and this project uses [CMake](https://cmake.org/), a versatile building system that supports many different compilers and platforms. You can download CMake [here](https://cmake.org/download/). **(Make sure to enable the feature to add CMake to the system PATH during the installation!)**
